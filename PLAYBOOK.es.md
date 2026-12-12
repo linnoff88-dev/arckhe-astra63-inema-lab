@@ -18,8 +18,8 @@ Crea una carpeta vacía. Guarda en ella el bloque completo de abajo como index.h
 Copia el ejemplo de abajo para crear la página. Para obtener la versión lista para usar, ve al repositorio. Ejecuta el comando localmente desde la raíz del proyecto. Abre la dirección que aparece abajo.
 
 ```sh
-git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
-cd astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
+cd arckhe-astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 

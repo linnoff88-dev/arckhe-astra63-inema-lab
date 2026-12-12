@@ -19,7 +19,7 @@ ARCKHÉ AI ran this test for anyone who receives failure alerts and wonders whet
 ## Start by pasting this prompt into your AI tool
 
 ```text
-Read the repository at https://github.com/linnoff88-dev/astra63-inema-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
+Read the repository at https://github.com/linnoff88-dev/arckhe-astra63-inema-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
 
 Then help me repeat the test with my own failure alerts, without changing any of my systems:
 1. Ask me for about 20 real alerts and remind me to hide names, phone numbers and codes.
@@ -46,8 +46,8 @@ Wait for me to say yes before creating any files.
 You need a browser. To run the kit locally, you also need `git` and Python 3. No API key is required.
 
 ```sh
-git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
-cd astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
+cd arckhe-astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 

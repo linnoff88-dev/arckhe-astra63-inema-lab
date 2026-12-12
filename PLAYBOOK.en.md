@@ -18,8 +18,8 @@ Create an empty folder. Save the entire block below as index.html in that folder
 Copy the example below to build the page. For the ready-to-use version, go to the repository. Run it locally from the project root. Open the address below.
 
 ```sh
-git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
-cd astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
+cd arckhe-astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 

@@ -19,7 +19,7 @@ Guía completa **https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/e
 ## Empieza pegando esta instrucción en tu IA
 
 ```text
-Lee el repositorio https://github.com/linnoff88-dev/astra63-inema-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-astra63-inema-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
 
 Luego, ayúdame a repetir la prueba con mis avisos de falla, sin cambiar ninguno de mis sistemas:
 1. Pídeme unos 20 avisos de fallas que ya ocurrieron y recuérdame que oculte los nombres, teléfonos y códigos.
@@ -46,8 +46,8 @@ Espera a que te diga que sí antes de crear archivos.
 Necesitas un navegador. Para ejecutar el kit de forma local, también necesitas `git` y Python 3. No se usa ninguna clave de API.
 
 ```sh
-git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
-cd astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
+cd arckhe-astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 
