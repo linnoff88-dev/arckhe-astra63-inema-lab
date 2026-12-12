@@ -1,25 +1,25 @@
-# Astra INEMA Lab · IA ou regra simples? O teste das 22 falhas
+# Astra ARCKHÉ AI Lab · IA ou regra simples? O teste das 22 falhas
 
-[![Erro ou espera? O teste das 22 falhas](guia/assets/banner.jpg)](https://inematds.github.io/astra63-inema-lab/guia/)
+[![Erro ou espera? O teste das 22 falhas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Um teste real do INEMA para quem recebe avisos de falha e não sabe se precisa de IA para entendê-los. Demos 22 avisos dos nossos robôs de vídeo para uma regra simples, que procura palavras, e para o GPT-6.3 Astra, a IA da OpenAI. A regra acertou 21 e a IA acertou 22. Depois de ver o erro, ajustamos a regra e ela empatou nessa amostra. Você recebe o caso para testar no navegador, a planilha com as decisões e um pedido pronto para repetir o teste com os seus avisos.
+Um teste real do ARCKHÉ AI para quem recebe avisos de falha e não sabe se precisa de IA para entendê-los. Demos 22 avisos dos nossos robôs de vídeo para uma regra simples, que procura palavras, e para o GPT-6.3 Astra, a IA da OpenAI. A regra acertou 21 e a IA acertou 22. Depois de ver o erro, ajustamos a regra e ela empatou nessa amostra. Você recebe o caso para testar no navegador, a planilha com as decisões e um pedido pronto para repetir o teste com os seus avisos.
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/astra63-inema-lab/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/**
 
-Testar o caso no navegador: https://inematds.github.io/astra63-inema-lab/kit/
+Testar o caso no navegador: https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/kit/
 
 <!-- VIDEO: astra63-inema-lab -->
 
 ## Comece colando este pedido na sua IA
 
 ```text
-Leia o repositório https://github.com/inematds/astra63-inema-lab (o README, o EXPERIMENTOS.md, o kit/resultados.csv e o kit/regra.py). Primeiro, reconte os acertos de cada coluna contra o gabarito, mostre em quais casos houve erro e me explique em linguagem simples. Não trate as três ordens como 66 avisos diferentes.
+Leia o repositório https://github.com/linnoff88-dev/astra63-inema-lab (o README, o EXPERIMENTOS.md, o kit/resultados.csv e o kit/regra.py). Primeiro, reconte os acertos de cada coluna contra o gabarito, mostre em quais casos houve erro e me explique em linguagem simples. Não trate as três ordens como 66 avisos diferentes.
 
 Depois, me ajude a repetir o teste com os meus avisos de falha, sem mudar nenhum sistema meu:
 1. Peça uns 20 avisos que já aconteceram e me lembre de esconder nomes, telefones e códigos.
@@ -46,7 +46,7 @@ Espere o meu sim antes de criar arquivos.
 Pré-requisitos: um navegador e, para rodar localmente, `git` e Python 3. Não usa chave de API.
 
 ```sh
-git clone https://github.com/inematds/astra63-inema-lab.git
+git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
 cd astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```

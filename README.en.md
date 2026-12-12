@@ -1,25 +1,25 @@
-# Astra INEMA Lab · AI or a simple rule? The 22 failure alerts test
+# Astra ARCKHÉ AI Lab · AI or a simple rule? The 22 failure alerts test
 
-[![Error or wait? The 22 failure alerts test](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-inema-lab/guia/en/)
+[![Error or wait? The 22 failure alerts test](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-INEMA ran this test for anyone who receives failure alerts and wonders whether they need AI to make sense of them. We gave 22 alerts from our video bots to a simple rule that looks for keywords and to GPT-6.3 Astra, OpenAI’s AI model. The rule got 21 right, and the AI got all 22 right. After looking at the one mistake, we adjusted the rule, and it matched the AI’s score on this sample. You can try the case in your browser, see the spreadsheet with the results, and use a ready-made prompt to repeat the test with your own alerts.
+ARCKHÉ AI ran this test for anyone who receives failure alerts and wonders whether they need AI to make sense of them. We gave 22 alerts from our video bots to a simple rule that looks for keywords and to GPT-6.3 Astra, OpenAI’s AI model. The rule got 21 right, and the AI got all 22 right. After looking at the one mistake, we adjusted the rule, and it matched the AI’s score on this sample. You can try the case in your browser, see the spreadsheet with the results, and use a ready-made prompt to repeat the test with your own alerts.
 
 ## 📖 User guide
 
-[Full guide](https://inematds.github.io/astra63-inema-lab/guia/en/)
+[Full guide](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/en/)
 
-[Try the case in your browser](https://inematds.github.io/astra63-inema-lab/kit/) (the kit and `EXPERIMENTOS.md` are in Portuguese)
+[Try the case in your browser](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/kit/) (the kit and `EXPERIMENTOS.md` are in Portuguese)
 
 <!-- VIDEO: astra63-inema-lab -->
 
 ## Start by pasting this prompt into your AI tool
 
 ```text
-Read the repository at https://github.com/inematds/astra63-inema-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
+Read the repository at https://github.com/linnoff88-dev/astra63-inema-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
 
 Then help me repeat the test with my own failure alerts, without changing any of my systems:
 1. Ask me for about 20 real alerts and remind me to hide names, phone numbers and codes.
@@ -46,7 +46,7 @@ Wait for me to say yes before creating any files.
 You need a browser. To run the kit locally, you also need `git` and Python 3. No API key is required.
 
 ```sh
-git clone https://github.com/inematds/astra63-inema-lab.git
+git clone https://github.com/linnoff88-dev/astra63-inema-lab.git
 cd astra63-inema-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```

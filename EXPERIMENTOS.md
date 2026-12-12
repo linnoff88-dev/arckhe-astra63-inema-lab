@@ -11,7 +11,7 @@ Em 12/12/2026 usamos o Codex com GPT-6.3 Astra, esforço médio, em leitura. Usa
 
 ## Como conferir
 
-Em [A, C e D](kit/pilotos.csv), a, m e r indicam apelo, montagem e revisão. Em D, −1 significa ausência de evidência visual. A, C e D compartilharam um pedido por condição. Recrie a imagem abrindo a [simulação](https://inematds.github.io/astra63-criatividade/kit/) com 6 e 4. Em [B](kit/resultados.csv), compare cada coluna com o gabarito fixado antes das rodadas. Consulte a [regra](kit/regra.py) e o [pedido](kit/pedido.txt). A entrada foi limitada aos primeiros 122 caracteres com identificadores mascarados. O CSV permite recontar as decisões. As mensagens internas ficam privadas.
+Em [A, C e D](kit/pilotos.csv), a, m e r indicam apelo, montagem e revisão. Em D, −1 significa ausência de evidência visual. A, C e D compartilharam um pedido por condição. Recrie a imagem abrindo a [simulação](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/kit/) com 6 e 4. Em [B](kit/resultados.csv), compare cada coluna com o gabarito fixado antes das rodadas. Consulte a [regra](kit/regra.py) e o [pedido](kit/pedido.txt). A entrada foi limitada aos primeiros 122 caracteres com identificadores mascarados. O CSV permite recontar as decisões. As mensagens internas ficam privadas.
 
 ## Antes de mudar qualquer serviço
 

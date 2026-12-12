@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astra INEMA Lab — ¿IA o una regla simple? La prueba de las 22 fallas</title>
-<meta name="description" content="Tu robot avisó que falló. ¿Fue un error o solo estaba esperando? Mira la prueba de INEMA con 22 avisos, una regla simple y GPT-6.3 Astra, y copia la instrucción para probar tus propios avisos.">
+<title>Astra ARCKHÉ AI Lab — ¿IA o una regla simple? La prueba de las 22 fallas</title>
+<meta name="description" content="Tu robot avisó que falló. ¿Fue un error o solo estaba esperando? Mira la prueba de ARCKHÉ AI con 22 avisos, una regla simple y GPT-6.3 Astra, y copia la instrucción para probar tus propios avisos.">
 <meta property="og:title" content="¿Error o espera? Haz la prueba antes de usar IA">
-<meta property="og:description" content="Una regla simple acertó 21 de 22. La IA acertó los 22. Mira el caso en el que dieron respuestas distintas. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/astra63-inema-lab/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-inema-lab/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-inema-lab/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-inema-lab/guia/es/">
+<meta property="og:description" content="Una regla simple acertó 21 de 22. La IA acertó los 22. Mira el caso en el que dieron respuestas distintas. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -299,11 +300,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🔎 Astra INEMA Lab</a>
+    <a class="logo" href="#top">🔎 Astra ARCKHÉ AI Lab</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones">
     <a href="#jeitos">3 formas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Resultados</a>
@@ -314,10 +313,10 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top">
     <h1>
-      <span class="marcao"><span class="nm">Astra INEMA Lab</span> <span class="esp">¿IA o regla simple? La prueba de las 22 fallas</span></span><span class="vh">: </span>
+      <span class="marcao"><span class="nm">Astra ARCKHÉ AI Lab</span> <span class="esp">¿IA o regla simple? La prueba de las 22 fallas</span></span><span class="vh">: </span>
       <span class="manchete"><span class="l">Tu bot avisó que falló.</span> <span class="l">¿Error o espera?</span> <span class="l"><em>Prueba antes de usar IA.</em></span></span>
     </h1>
-    <p class="lead">Si confundes una espera con un error, puedes repetir un trabajo que ya estaba en marcha. Les dimos 22 avisos de falla del INEMA a una regla simple (una lista de palabras) y a GPT-6.3 Astra, la IA de OpenAI. Aquí puedes ver en qué acertó cada uno y copiar la prueba para hacerla con tus propios avisos.</p>
+    <p class="lead">Si confundes una espera con un error, puedes repetir un trabajo que ya estaba en marcha. Les dimos 22 avisos de falla del ARCKHÉ AI a una regla simple (una lista de palabras) y a GPT-6.3 Astra, la IA de OpenAI. Aquí puedes ver en qué acertó cada uno y copiar la prueba para hacerla con tus propios avisos.</p>
   </div>
   <figure class="f2"><img src="../assets/banner-es.jpg" alt="¿Error o espera? Una regla simple y la IA frente a 22 avisos de falla" width="1400" height="788"></figure>
   <div class="h-bot">
@@ -338,7 +337,7 @@
 
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">En una frase</p>
-  <p class="frase"><strong>Quieres saber si de verdad necesitas IA para entender los avisos de falla de tu sistema.</strong> Este material gratuito muestra una prueba real del INEMA con avisos de nuestros robots de video e incluye tres cosas.</p>
+  <p class="frase"><strong>Quieres saber si de verdad necesitas IA para entender los avisos de falla de tu sistema.</strong> Este material gratuito muestra una prueba real del ARCKHÉ AI con avisos de nuestros robots de video e incluye tres cosas.</p>
   <ul class="tres-j">
     <li><b>El caso en que discreparon</b>. Intenta clasificarlo y luego lee la explicación.</li>
     <li><b>La hoja de cálculo con las 22 decisiones</b>. Puedes volver a contar los aciertos.</li>
@@ -483,7 +482,7 @@
 
   <div class="questao">
   <h3 class="q-tit"><span>1</span>Entonces, ¿vale la pena cambiar la regla por la IA?</h3>
-  <p class="sub">Todavía es pronto para decidir con esta prueba. En el INEMA seguimos usando los mismos sistemas.</p>
+  <p class="sub">Todavía es pronto para decidir con esta prueba. En el ARCKHÉ AI seguimos usando los mismos sistemas.</p>
   <div class="duas">
     <figure class="q-img"><img src="../assets/questao-trocar.jpg" alt="Una llave manual y un brazo robótico frente al mismo tornillo" loading="lazy" width="1000" height="667"></figure>
     <div class="bloco">
@@ -553,7 +552,7 @@
       <p>Copia este texto para dárselo a tu IA.</p>
       <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/astra63-inema-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/astra63-inema-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
 
 Luego, ayúdame a repetir la prueba con mis avisos de falla, sin cambiar ninguno de mis sistemas:
 1. Pídeme unos 20 avisos de fallas que ya ocurrieron y recuérdame que oculte los nombres, teléfonos y códigos.
@@ -566,8 +565,8 @@ Espera a que te diga que sí antes de crear archivos.</pre>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut"><a href="../../kit/">Abre el caso en el navegador (en portugués)</a>. Puedes cambiar la hoja de cálculo y ver cómo se actualiza el conteo al instante.</p></div>
-    <div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">Puedes encontrar la página, la hoja de cálculo y la regla en el repositorio <a href="https://github.com/inematds/astra63-inema-lab" target="_blank" rel="noopener">github.com/inematds/astra63-inema-lab</a>. No hace falta un instalador.</p></div>
-    <div class="bloco"><h3>¿Dónde están los detalles técnicos?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/astra63-inema-lab/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Si quieres armar todo desde cero, consulta el <a href="https://github.com/inematds/astra63-inema-lab/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+    <div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">Puedes encontrar la página, la hoja de cálculo y la regla en el repositorio <a href="https://github.com/linnoff88-dev/astra63-inema-lab" target="_blank" rel="noopener">github.com/linnoff88-dev/astra63-inema-lab</a>. No hace falta un instalador.</p></div>
+    <div class="bloco"><h3>¿Dónde están los detalles técnicos?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/astra63-inema-lab/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Si quieres armar todo desde cero, consulta el <a href="https://github.com/linnoff88-dev/astra63-inema-lab/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -580,9 +579,9 @@ Espera a que te diga que sí antes de crear archivos.</pre>
     <div class="numero"><b>21 de 22</b><span>aciertos de la regla simple. Solo falló en el caso 16.</span></div>
     <div class="numero"><b>22 de 22</b><span>aciertos de GPT-6.3 Astra con los mismos avisos en tres órdenes distintos. Recibió una explicación de cada causa; la regla no.</span></div>
     <div class="numero"><b>1 línea</b><span>más en la regla bastó para empatar en esa muestra.</span></div>
-    <div class="numero"><b>0 cambios</b><span>en los sistemas del INEMA. La prueba solo leyó registros.</span></div>
+    <div class="numero"><b>0 cambios</b><span>en los sistemas del ARCKHÉ AI. La prueba solo leyó registros.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Consulta la <a href="https://github.com/inematds/astra63-inema-lab/blob/main/kit/resultados.csv" target="_blank" rel="noopener">hoja de cálculo con las 22 decisiones</a> y <a href="https://github.com/inematds/astra63-inema-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">las otras tres pruebas del mismo día</a> (en portugués). Los avisos originales son internos y no se publicaron. Para saber más sobre el modelo, lee el <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anuncio de OpenAI</a>.</p>
+  <p class="sub" style="font-size:.93rem">Consulta la <a href="https://github.com/linnoff88-dev/astra63-inema-lab/blob/main/kit/resultados.csv" target="_blank" rel="noopener">hoja de cálculo con las 22 decisiones</a> y <a href="https://github.com/linnoff88-dev/astra63-inema-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">las otras tres pruebas del mismo día</a> (en portugués). Los avisos originales son internos y no se publicaron. Para saber más sobre el modelo, lee el <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anuncio de OpenAI</a>.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -600,18 +599,18 @@ Espera a que te diga que sí antes de crear archivos.</pre>
 
 <section class="fecho"><div class="wrap">
   <h2>¿Cuántas veces has vuelto a hacer algo que solo estaba tardando?</h2>
-  <p>La prueba completa está gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <p>La prueba completa está gratis en <a href="https://arckhe" target="_blank" rel="noopener">arckhe</a>, directo en internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Copiar el pedido y empezar</a></div>
-  <p class="tresv"><span>De la misma serie:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">Comparativa</a><a href="https://inematds.github.io/astra63-produtividade/guia/es/">Auditoría</a><a href="https://inematds.github.io/astra63-criatividade/guia/es/">Simulación</a><a href="https://inematds.github.io/astra63-persistencia/guia/es/">Persistencia</a></p>
+  <p class="tresv"><span>De la misma serie:</span> <a href="https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/guia/es/">Comparativa</a><a href="https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/es/">Auditoría</a><a href="https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/es/">Simulación</a><a href="https://linnoff88-dev.github.io/arckhe-astra63-persistencia/guia/es/">Persistencia</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Astra INEMA Lab · estudio del INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/astra63-inema-lab" target="_blank" rel="noopener">GitHub</a>
+    <span>Astra ARCKHÉ AI Lab · estudio del ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/astra63-inema-lab" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
