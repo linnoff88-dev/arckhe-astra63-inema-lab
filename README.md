@@ -1,6 +1,6 @@
 # Astra ARCKHÉ AI Lab · IA ou regra simples? O teste das 22 falhas
 
-[![Erro ou espera? O teste das 22 falhas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/)
+[![Erro ou espera? O teste das 22 falhas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,16 +10,16 @@ Um teste real do ARCKHÉ AI para quem recebe avisos de falha e não sabe se prec
 
 ## 📖 Guia de uso
 
-Guia completo: **https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/**
 
-Testar o caso no navegador: https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/kit/
+Testar o caso no navegador: https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/kit/
 
-<!-- VIDEO: astra63-inema-lab -->
+<!-- VIDEO: astra63-arckhe-lab -->
 
 ## Comece colando este pedido na sua IA
 
 ```text
-Leia o repositório https://github.com/linnoff88-dev/arckhe-astra63-inema-lab (o README, o EXPERIMENTOS.md, o kit/resultados.csv e o kit/regra.py). Primeiro, reconte os acertos de cada coluna contra o gabarito, mostre em quais casos houve erro e me explique em linguagem simples. Não trate as três ordens como 66 avisos diferentes.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab (o README, o EXPERIMENTOS.md, o kit/resultados.csv e o kit/regra.py). Primeiro, reconte os acertos de cada coluna contra o gabarito, mostre em quais casos houve erro e me explique em linguagem simples. Não trate as três ordens como 66 avisos diferentes.
 
 Depois, me ajude a repetir o teste com os meus avisos de falha, sem mudar nenhum sistema meu:
 1. Peça uns 20 avisos que já aconteceram e me lembre de esconder nomes, telefones e códigos.
@@ -46,8 +46,8 @@ Espere o meu sim antes de criar arquivos.
 Pré-requisitos: um navegador e, para rodar localmente, `git` e Python 3. Não usa chave de API.
 
 ```sh
-git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
-cd arckhe-astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab.git
+cd arckhe-astra63-arckhe-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 

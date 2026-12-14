@@ -1,6 +1,6 @@
 # Astra ARCKHÉ AI Lab · ¿IA o una regla simple? La prueba de las 22 fallas
 
-[![¿Error o espera? La prueba de las 22 fallas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/es/)
+[![¿Error o espera? La prueba de las 22 fallas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,16 +10,16 @@ Una prueba real de ARCKHÉ AI para quienes reciben avisos de falla y no saben si
 
 ## 📖 Guía de uso
 
-Guía completa **https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/es/**
+Guía completa **https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/es/**
 
-[Prueba el caso en el navegador](https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/kit/) (el kit y `EXPERIMENTOS.md` están en portugués).
+[Prueba el caso en el navegador](https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/kit/) (el kit y `EXPERIMENTOS.md` están en portugués).
 
-<!-- VIDEO: astra63-inema-lab -->
+<!-- VIDEO: astra63-arckhe-lab -->
 
 ## Empieza pegando esta instrucción en tu IA
 
 ```text
-Lee el repositorio https://github.com/linnoff88-dev/arckhe-astra63-inema-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab (README, EXPERIMENTOS.md, kit/resultados.csv y kit/regra.py). Primero, vuelve a contar los aciertos de cada columna comparándola con la clave de respuestas. Muéstrame en qué casos hubo errores y explícamelos con palabras sencillas. No cuentes los tres órdenes como si fueran 66 avisos distintos.
 
 Luego, ayúdame a repetir la prueba con mis avisos de falla, sin cambiar ninguno de mis sistemas:
 1. Pídeme unos 20 avisos de fallas que ya ocurrieron y recuérdame que oculte los nombres, teléfonos y códigos.
@@ -46,8 +46,8 @@ Espera a que te diga que sí antes de crear archivos.
 Necesitas un navegador. Para ejecutar el kit de forma local, también necesitas `git` y Python 3. No se usa ninguna clave de API.
 
 ```sh
-git clone https://github.com/linnoff88-dev/arckhe-astra63-inema-lab.git
-cd arckhe-astra63-inema-lab
+git clone https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab.git
+cd arckhe-astra63-arckhe-lab
 python3 -m http.server 8091 --bind 127.0.0.1
 ```
 

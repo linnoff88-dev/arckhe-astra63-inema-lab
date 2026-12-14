@@ -8,10 +8,10 @@
 <meta name="description" content="Your bot reported a failure. Did something go wrong, or was it still waiting? See how ARCKHÉ AI tested 22 alerts with a simple rule and GPT-6.3 Astra, and copy the prompt to test your own alerts.">
 <meta property="og:title" content="Error or delay? Test before adding AI">
 <meta property="og:description" content="A simple rule got 21 out of 22 right. AI got all 22. See the case where they disagreed. Free at arckhe.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-astra63-inema-lab/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-astra63-arckhe-lab/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -552,7 +552,7 @@
       <p>Copy this prompt for your AI tool.</p>
       <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository at https://github.com/linnoff88-dev/arckhe-astra63-inema-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
+<pre id="pedidoTxt">Read the repository at https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab, including README, EXPERIMENTOS.md, kit/resultados.csv and kit/regra.py. First, check each column against the answer key and count the correct answers. Show me which cases were wrong and explain them in plain language. The three orders use the same alerts, so don't count them as 66 different alerts.
 
 Then help me repeat the test with my own failure alerts, without changing any of my systems:
 1. Ask me for about 20 real alerts and remind me to hide names, phone numbers and codes.
@@ -565,12 +565,12 @@ Wait for me to say yes before creating any files.</pre>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Just want to see how it works?</h3><p class="mut"><a href="../../kit/">Open the case in your browser (in Portuguese)</a>. You can edit the spreadsheet and see the totals update right away.</p></div>
-    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The page, spreadsheet and rule are ready to use from the repository at <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-astra63-inema-lab</a>.</p></div>
-    <div class="bloco"><h3>Where are the technical details?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The page, spreadsheet and rule are ready to use from the repository at <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-astra63-arckhe-lab</a>.</p></div>
+    <div class="bloco"><h3>Where are the technical details?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
   </div>
 </div></div></section>
 
-<!-- VIDEO: explicavideo astra63-inema-lab -->
+<!-- VIDEO: explicavideo astra63-arckhe-lab -->
 
 <section id="prova"><div class="wrap">
   <p class="kicker">Results</p>
@@ -581,7 +581,7 @@ Wait for me to say yes before creating any files.</pre>
     <div class="numero"><b>1 extra line</b><span>was enough for the rule to match the AI on this sample.</span></div>
     <div class="numero"><b>0 changes</b><span>to ARCKHÉ AI systems. We only read the logs.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">See the <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab/blob/main/kit/resultados.csv" target="_blank" rel="noopener">spreadsheet with all 22 decisions</a> and <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">the other three tests from the same day</a> (in Portuguese). The original alerts are for internal use and remain private. To learn about the model, see the <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI announcement</a>.</p>
+  <p class="sub" style="font-size:.93rem">See the <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab/blob/main/kit/resultados.csv" target="_blank" rel="noopener">spreadsheet with all 22 decisions</a> and <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">the other three tests from the same day</a> (in Portuguese). The original alerts are for internal use and remain private. To learn about the model, see the <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI announcement</a>.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -610,7 +610,7 @@ Wait for me to say yes before creating any files.</pre>
   <nav aria-label="Footer">
     <span>Astra ARCKHÉ AI Lab · a study by ARCKHÉ AI</span>
     <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
-    <a href="https://github.com/linnoff88-dev/arckhe-astra63-inema-lab" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-astra63-arckhe-lab" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
